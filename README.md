@@ -8,6 +8,8 @@ Connect this repository to a Vercel project with the project root at the reposit
 
 The site is built with React and Vite. Vercel should use `npm run build` and the default `dist` output directory.
 
+Enable Web Analytics in the company site's Vercel project and redeploy to collect page views. Query strings and fragments are removed from reported URLs.
+
 ## Claims and launch checks
 
 - Company identity and CAC registration number are shown from the incorporation certificate.
