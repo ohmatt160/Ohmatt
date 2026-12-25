@@ -28,6 +28,7 @@ export default function CompanyProfile() {
 
   return (
     <>
+      <div className="sticky-site-top">
       <ChristmasGreeting />
       <header className="site-header">
         <nav className="nav wrap" aria-label="Main navigation">
@@ -42,6 +43,7 @@ export default function CompanyProfile() {
           </div>
         </nav>
       </header>
+      </div>
 
       <main id="top">
         <section className="hero band">
