@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ArrowRight, ArrowUpRight, Building2, Cpu, UserRound } from "lucide-react";
 import "../styles.css";
+import ChristmasGreeting from "./ChristmasGreeting";
 
 const productUrl = "https://ai.ohmatt.com";
 
@@ -27,6 +28,7 @@ export default function CompanyProfile() {
 
   return (
     <>
+      <ChristmasGreeting />
       <header className="site-header">
         <nav className="nav wrap" aria-label="Main navigation">
           <a className="brand" href="#top" aria-label="Ohmatt AI Systems home">
